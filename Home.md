@@ -1,7 +1,7 @@
 Welcome to the ProjectDoG wiki!
 
 
-The interest has steadily risen for the casual market. With this project I will re-teach myself Unity basics and in addition of the touch control. The chosen platform SDK will be IOS. 
+The interest has steadily risen from the casual market. With this project I will re-teach myself Unity basics and in addition of the touch control. The chosen platform SDK will be IOS. 
 
 Focus on the group will be from children from age 8-12. the function will be easy accessible with no prior knowledge of endless game. The game will pinpoint what the children should do and how to avoid the obstacle. 
 
