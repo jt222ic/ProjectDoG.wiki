@@ -13,17 +13,17 @@ c#,
 objective-c,
 
 game requirement:
-*Player should run to the right
-*environment interaction with the Player
-*Coins collection
-*Highscore
+* Player should run to the right
+* environment interaction with the Player
+* Coins collection
+* Highscore
 * A.I
 
 addition game requirement:
-*Main menu
-*LeaderBoard
+* Main menu
+* LeaderBoard
 * Sound
-*Animation
+* Animation
 * Polishing
 
 
