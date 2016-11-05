@@ -1,29 +1,33 @@
 Tools requirement:
 
-Unity
-PDF
-xCode
-Visual Studio
-FL studio
-Photoshop
+* Unity
+* PDF
+* xCode
+* Visual Studio
+* FL studio
+* Photoshop
 
 
 Lauguage requirement:
-c#,
-objective-c,
+* c#,
+* objective-c,
 
-game requirement:
+Game requirement:
 * Player should run to the right
 * environment interaction with the Player
 * Coins collection
 * Highscore
 * A.I
 
-addition game requirement:
+Addition game requirement:
 * Main menu
 * LeaderBoard
 * Sound
 * Animation
 * Polishing
 
+GUIDE
 
+* Youtube
+* Stackoverflow
+* other member
