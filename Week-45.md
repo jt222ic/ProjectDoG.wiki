@@ -14,3 +14,8 @@ I manage to Create a playerObject, to make it jump and standing on a LayerObject
 The PlayerObject is running vertically to the right.
 
 "UPDATE" i have to draw a new blueprints over the game which i can fully understand where i have to begin and advance
+
+"Update knightTime"
+
+The animation this time make sense where i manage to pull it through with running animation with right frames and position,
+First you click on player, create a animation, and a animator, then you record the frames, and drag it into the media player, then you have to remove the fixed transition because we use frames, then get the component of animator and set some condition when it can pull it through
