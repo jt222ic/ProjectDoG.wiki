@@ -6,4 +6,5 @@ Possible outcome from Test:
 * Object Death Collision(to remove gameobject so it wont strain the game)
 * Physics
 * Platform
+* RopePhysics and collider
 
