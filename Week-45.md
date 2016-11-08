@@ -12,3 +12,5 @@ Creating a Script and putting necessary tools for each transform object to make 
 
 I manage to Create a playerObject, to make it jump and standing on a LayerObject("GRound"), which he cant constantly jump
 The PlayerObject is running vertically to the right.
+
+"UPDATE" i have to draw a new blueprints over the game which i can fully understand where i have to begin and advance
