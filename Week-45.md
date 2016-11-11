@@ -19,3 +19,13 @@ The PlayerObject is running vertically to the right.
 
 The animation this time make sense where i manage to pull it through with running animation with right frames and position,
 First you click on player, create a animation, and a animator, then you record the frames, and drag it into the media player, then you have to remove the fixed transition because we use frames, then get the component of animator and set some condition when it can pull it through
+
+
+* Thursday && Friday
+
+This time around was mostly research on other more experience game-designer on their perspective around polishing and creativity. The importance of frame handling and the overall bigger picture around goal. In the development i took the existing assets sprites that contains many frames. By using grid system i can seperate the object to each individual frame and collab it into my own set of platform. I have forgot how to generate platform but by the help of youtube streamer i can pull it off.  
+
+
+* Summary:
+
+This week has been slow but the project has begun. The important fact is that the project is in development instead of being idle and not making any advance or improvement. I should have prolonged my work schedule. The time i put was foremost download all the qualified tools and re-learn the odds things. 
