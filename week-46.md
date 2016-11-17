@@ -15,5 +15,7 @@ this time around i speed up my work with having two computer online, so i can wo
 
 
 "UPDATED" have watch all the tutorials from Death collision, restart the game and collecting coins. I have done this from my past project, which i have overall experience on how to create, Right now i need to teach myself on how to make 
-
 Parallax background, Swipe function and Rope, then my game will almost be completed with more polishing.  
+
+
+"Updated" Paralax wasnt hard as i thought it would be, took a bit of code of a teacher, and made it to adapt to an endlessrunner, so now it doesnt really move parallax but all the 3 backgrounds following the player.
