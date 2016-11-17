@@ -7,6 +7,8 @@ Created a platformDestroyer, to find the location of platformdestructionpoint wh
 
 Problem i have in Unity Script, is to know when and how to function the embedded position script on how to fully manually create my own solution. So i will work it more thoughtfully and create my own solution instead of copy out of someone else.
 
-
 * Wednesday
 I have hard time following on about object pooling but i manage to pull it off on how the developer thought it out, by making 7 object at the beginning and set them to inactive and add them into an array or list,then from the platform generator call on the GetPooledfunction, to return the closes poolObject 
+
+* Thurseday 
+this time around i speed up my work with having two computer online, so i can work simultaneous on both my work and the tutorial guide. So far i have learn on how everythings work out and start to implement my own self idea into the script. Obviously i still need to follow the guide, but i start to focusing more on how to debugging and understanding the code.  
