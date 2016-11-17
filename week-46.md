@@ -11,4 +11,9 @@ Problem i have in Unity Script, is to know when and how to function the embedded
 I have hard time following on about object pooling but i manage to pull it off on how the developer thought it out, by making 7 object at the beginning and set them to inactive and add them into an array or list,then from the platform generator call on the GetPooledfunction, to return the closes poolObject 
 
 * Thurseday 
-this time around i speed up my work with having two computer online, so i can work simultaneous on both my work and the tutorial guide. So far i have learn on how everythings work out and start to implement my own self idea into the script. Obviously i still need to follow the guide, but i start to focusing more on how to debugging and understanding the code.  
+this time around i speed up my work with having two computer online, so i can work simultaneous on both my work and the tutorial guide. So far i have learn on how everythings work out and start to implement my own self idea into the script. Obviously i still need to follow the guide, but i start to focusing more on how to debugging and understanding the code. 
+
+
+"UPDATED" have watch all the tutorials from Death collision, restart the game and collecting coins. I have done this from my past project, which i have overall experience on how to create, Right now i need to teach myself on how to make 
+
+Parallax background, Swipe function and Rope, then my game will almost be completed with more polishing.  
