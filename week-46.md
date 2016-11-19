@@ -19,3 +19,7 @@ Parallax background, Swipe function and Rope, then my game will almost be comple
 
 
 "Updated" Paralax wasnt hard as i thought it would be, took a bit of code of a teacher, and made it to adapt to an endlessrunner, so now it doesnt really move parallax but all the 3 backgrounds following the player.
+
+* Saturday
+
+Created a score manager to handle the score and the highscore, by implementing score increase with time delta and round it out in whole number. When Score reach the milestone the highscore change to the score etc. nothing much difficulty than maybe redone my ui to look more appealing, since this is still a prototype
