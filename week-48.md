@@ -4,3 +4,7 @@ This time I try to reach higher in knowledge by sitting longer in front of compu
 * Monday 
 
 Tried to make a Rendering Line because of my game differs from the user guide. I couldn't implement all the function properly. Swipe detection Line follows the mouseposition and i havent scale my game after it. So instead of trying to find the mouse in the game i try to build a new project, where i focusing on swipe and rope physics and rendering. 
+
+"Update" 
+
+the game is endless so the camera moving constantly to the right, so then i have to update the mouse position constantly or make it separate identity.
