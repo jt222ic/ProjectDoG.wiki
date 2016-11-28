@@ -1,0 +1,1 @@
+This time I try to reach higher in knowledge by sitting longer in front of computer to solve on creating a swipe pattern such as fruit ninja. So this week i will only focusing on how to make swipe and to be able to implement it on the game. 
