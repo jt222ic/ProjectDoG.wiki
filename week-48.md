@@ -13,3 +13,6 @@ the game is endless so the camera moving constantly to the right, so then i have
 * Tuesday
 
 It is way to hard for me to understand how adaption works with the camera, i need some bigger investment in research on how to convert from smaller screen to adapt to larger without any bigger trouble.
+
+"Update"  
+Manage to create a lineRenderer to be able to use the swipe function the problem arise is that the object doesnt contain any collision which become problems if the computer cant understand where collider starts and when it ends.
