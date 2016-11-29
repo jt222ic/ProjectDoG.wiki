@@ -8,3 +8,8 @@ Tried to make a Rendering Line because of my game differs from the user guide. I
 "Update" 
 
 the game is endless so the camera moving constantly to the right, so then i have to update the mouse position constantly or make it separate identity.
+
+
+* Tuesday
+
+It is way to hard for me to understand how adaption works with the camera, i need some bigger investment in research on how to convert from smaller screen to adapt to larger without any bigger trouble.
