@@ -16,3 +16,7 @@ It is way to hard for me to understand how adaption works with the camera, i nee
 
 "Update"  
 Manage to create a lineRenderer to be able to use the swipe function the problem arise is that the object doesnt contain any collision which become problems if the computer cant understand where collider starts and when it ends.
+
+*WednesDay 
+
+This time around i mange to put a collider box for everyeach draw when i hold it off it will deactive the collidergameobject, the problem is too many object get instantiated and i need to know how to pool those object to not heat up the game.
