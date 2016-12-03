@@ -23,3 +23,8 @@ This time around i mange to put a collider box for everyeach draw when i hold it
 
 *Saturday 
 i begun working with rope physics and connection. Possible outcome to use hingejoint 2d in unity or distance2d joint.
+one to swipe a rope and drop the platform,
+enemy hedgehog can be clicked or swiped 
+and a moving platform
+
+for my ver 1. should be completed this month
