@@ -20,3 +20,6 @@ Manage to create a lineRenderer to be able to use the swipe function the problem
 *WednesDay 
 
 This time around i mange to put a collider box for everyeach draw when i hold it off it will deactive the collidergameobject, the problem is too many object get instantiated and i need to know how to pool those object to not heat up the game.
+
+*Saturday 
+i begun working with rope physics and connection. Possible outcome to use hingejoint 2d in unity or distance2d joint.
