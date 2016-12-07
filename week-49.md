@@ -2,3 +2,5 @@ This week I am planned to implement some water physics, the problem i have with 
 
 Wednesday.
 "Update", Did more research about Newton second law of motion and Hookes law on how to apply it into water physics.
+Hookes law:
+https://en.wikipedia.org/wiki/Hooke's_law
