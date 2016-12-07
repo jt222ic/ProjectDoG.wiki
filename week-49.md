@@ -8,3 +8,17 @@ https://en.wikipedia.org/wiki/Hooke's_law
 
 NewTon Second law of motion:
 https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion
+
+
+
+ // F : force
+    // m : mass
+    // a : acceleration
+    // x: discplacement of object
+
+
+    // Hookes law : F=−kx         this representantion of a spring and spring discplacement when pushing the spring , the k is a constant spring which you put ona  strian on a string
+    // NewTon Second Law of Motion : F=ma      force accelerate the mass and the mass get lighter
+
+
+    // a=−k/mx     Like VTS (swedish) to know how acceleration goes between distance and time, put this time is acceleration between particles. 
