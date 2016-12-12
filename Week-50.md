@@ -1,0 +1,22 @@
+The prototype week is not over yet!, i want to test how to implement Teeter(gungbräda). I will face some difficulty on how to correctly implement velocity and the right body mass for its gravity to push the player at the X-angle,
+
+
+* Monday
+
+ForceMode       |   Use
+-----------------------------------------------------------------------
+Force (default) |   Accelerate an object over 1 time step, based on its mass.
+                |   Units: Newtons = kg * m/s^2
+                |
+Acceleration    |   Accelerate an object over 1 time step, ignoring its mass. (like gravity)
+                |   Units: m/s^2
+                |
+Impulse         |   Instantaneously propel an object, based on its mass
+                |   Units: N * s = kg * m/s
+                |
+VelocityChange  |   Instantaneously propel an object, ignoring its mass
+                |   (like body.velocity = foo, except multiple scripts can stack)
+                |   Units:  m/s
+
+
+with this can help me to understand which alternative i . In Fact Unity has some knowledgeable sources about how to manually program the velocity of the object depending the situation, but with further research I can perhaps polish it during my ending of development life. 
