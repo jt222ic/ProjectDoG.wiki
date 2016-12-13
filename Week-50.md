@@ -20,3 +20,8 @@ VelocityChange  |   Instantaneously propel an object, ignoring its mass
 
 
 with this can help me to understand which alternative i . In Fact Unity has some knowledgeable sources about how to manually program the velocity of the object depending the situation, but with further research I can perhaps polish it during my ending of development life. 
+
+
+* Tuesday i continue on making the prototype, since I have bought a wacom paiting table, so the delivering will take in about 2-5 days.
+
+This time i took upon a Rope Challenge to create my own sort of functioning rope.
