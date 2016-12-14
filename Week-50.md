@@ -29,4 +29,4 @@ This time i took upon a Rope Challenge to create my own sort of functioning rope
 
 * WednesDay
 
-I have started to practice on drawing Animals, My main dog will be a Inu Dog which kinda fits the natural world I am creating. The thing i need to teach myself is to learn about dog anatomy to perfectly master the animation and the dog behaviour. So i did a little research on how to draw real animal and at the same time Cartoonish animal.
+I have started to practice on drawing Animals, My main dog will be a Inu Dog which kinda fits the natural world I am creating. The thing i need to teach myself is to learn about dog anatomy to perfectly master the animation and the dog behaviour. So i did a little research on how to draw real animal and at the same time Cartoonish animal. So we can say this is me taking a rest from programming for a while, I may work with the rope depending on how much time consuming the drawing is.
