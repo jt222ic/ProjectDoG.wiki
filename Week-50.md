@@ -25,3 +25,8 @@ with this can help me to understand which alternative i . In Fact Unity has some
 * Tuesday i continue on making the prototype, since I have bought a wacom paiting table, so the delivering will take in about 2-5 days.
 
 This time i took upon a Rope Challenge to create my own sort of functioning rope.
+
+
+* WednesDay
+
+I have started to practice on drawing Animals, My main dog will be a Inu Dog which kinda fits the natural world I am creating. The thing i need to teach myself is to learn about dog anatomy to perfectly master the animation and the dog behaviour. So i did a little research on how to draw real animal and at the same time Cartoonish animal.
