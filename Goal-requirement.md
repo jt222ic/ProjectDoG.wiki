@@ -6,7 +6,7 @@ Tools requirement:
 * Visual Studio
 * FL studio
 * Photoshop
-
+* Updated need to find a free program for photoshoping: aseprite, inkscape
 
 Lauguage requirement:
 * c#,
