@@ -5,7 +5,7 @@ Monday
 I failed to properly set the design for the dog from what I am imagine,  the tools i used didnt help me to fill in details about the dog so i need another day for research and mastering the Krita available tools.
 
 
-Tuesday
+* Tuesday
 
 I did a missteps on how to progress and be done with 2d sprite art.
 
@@ -16,4 +16,8 @@ So Here is the conclusion on how to complete the asset:
 3. Inking the dog (use ink pen to circle around important body part.
 4. fill in color and using the magic wand tool( fill in standard color for each body part
 5. setting detail
-6. 
+
+
+*Wednesday
+
+I conclude that I needed to schetch dog running in animation on how it looks. Right now I can say the game art looks acceptable, I find it running like what i expected. Now the bigger problem arise, is if i should use the tools inkscape to build the sketches to Vector map, or should i continue using hand-drawn to create bit map. So I have planned to do some bigger research on-how-to create 2d game asset, which are the preferenced.
