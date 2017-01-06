@@ -24,7 +24,7 @@ Manage to complete polish the schets that actually look like a dog with circle b
 
 * Friday 
 
-Christmas is coming closer and I am satisfied with my work with animation. Just kinda uptight following the schedule and forgetting programming. So after New year eve I will force myself to wake up much earlier and spend further with my project to progressively advance to next step. 
+Christmas is coming closer and I am satisfied with my work with animation. Just kinda uptight following the schedule and forgetting programming. So after New year eve I will force myself to wake up much earlier and spend further with my project to progressively advance to next step.  I ignore on continue to work on krita, which i cannot get a straight line from the pic by recreating. So my solution was to use Vector graphic, that differs from working with Bitmap program.
 
 
 
