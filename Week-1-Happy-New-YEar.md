@@ -28,4 +28,5 @@ I conclude that I needed to schetch dog running in animation on how it looks. Ri
 
 *Friday 
 
-I need to force myself to self teaching me how to use Vector graphics to be able to implement cartoonish graphic. Inkscape is a vector program which use a lot of benzier brust tools to connect all the nodes existing. 
+I need to force myself to self teaching me how to use Vector graphics to be able to implement cartoonish graphic. Inkscape is a vector program which use a lot of benzier brust tools to connect all the nodes existing.  I ignore on continue to work on krita, which i cannot get a straight line from the pic by recreating. So my solution was to use Vector graphic, that differs from working with Bitmap program.
+
