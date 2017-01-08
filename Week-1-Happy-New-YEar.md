@@ -30,3 +30,6 @@ I conclude that I needed to schetch dog running in animation on how it looks. Ri
 
 I need to force myself to self teaching me how to use Vector graphics to be able to implement cartoonish graphic. Inkscape is a vector program which use a lot of benzier brust tools to connect all the nodes existing.  I ignore on continue to work on krita, which i cannot get a straight line from the pic by recreating. So my solution was to use Vector graphic, that differs from working with Bitmap program.
 
+* Sunday 
+
+Clean drawing all the schetses to separate the body part and to be able to make it into png or for further development in skeleton animation depending on how much time I need until the next week. 
