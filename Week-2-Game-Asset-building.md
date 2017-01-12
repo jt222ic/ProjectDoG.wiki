@@ -20,7 +20,7 @@ Platform (background 3) Mountain
 To be certain on which subject and which content I will be using. I add in Mountains as third background to help the other background to stick out more, The choosing color will be  blue, white, lighter blue, dark blue to visualize cold mountain weather.  I lack much of shadowing techique, so I have to find some reference on how to shade in vector. 
 
 
-*Thursday 
+* Thursday 
 Platform ground snow mountain
 
 a character needs a ground to stand on so draw a mountain snow ground. Inspiration is from other game designer, so I loaned some color palette to have a bigger understanding on color formula. 
