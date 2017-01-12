@@ -1,1 +1,24 @@
 Game asset
+
+This time is full hours of handwork designing the game outlet. My game design subject is more japanese oriented Shinto history, which falls upon many mythological creature and temple. The designing will be during the cold winter day, sakura flower newly bloomed. 
+
+* Monday
+
+Platform object , (background 1) where building are set during the endless runner. The buildings are from different shinto temple house. Using the inkscape vector based. The design did not reach my expectation, it needed some polishing with shading and structure. 
+
+
+* Tuesday 
+Platform (background 2)
+
+This time around I included sakura flower, which I digital drawing with vector based engine. It looks plain by its own design, but if you combined it with background 1, marvelous.
+
+
+* Wednesday
+
+Platform (background 3) Mountain
+
+To be certain on which subject and which content I will be using. I add in Mountains as third background to help the other background to stick out more, The choosing color will be  blue, white, lighter blue, dark blue to visualize cold mountain weather. 
+
+
+*Thursday 
+
