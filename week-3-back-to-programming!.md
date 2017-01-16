@@ -9,6 +9,6 @@ Time to practicing programming again, I have become quit rusty, but it will easi
 "UPDATE"
 
 
-I started to look at my Player-controller Script and  it looks horrendous.  It had some issues and  needed some new comments . It may needed some clean up. The code was  so I can factorize the code to the point that even I can understand the code. 
+I started to look at my Player-controller Script and  it looks horrendous.  It had some issues and  needed some new comments . I may extra hours to just clean up the code.
 
 
