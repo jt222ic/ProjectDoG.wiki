@@ -12,3 +12,6 @@ Time to practicing programming again, I have become quit rusty, but it will easi
 I started to look at my Player-controller Script and  it looks horrendous.  It had some issues and  needed some new comments . I may extra hours to just clean up the code.
 
 
+It origin from many rules on how to refine the game, which makes me very confused on connecting each dots from each puzzle to make this game feel refined.
+
+
