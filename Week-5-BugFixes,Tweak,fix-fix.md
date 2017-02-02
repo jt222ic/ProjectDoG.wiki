@@ -1,0 +1,2 @@
+Not much to evaluate about debugging and balancing the game. Refactoring the code so it can be deem readable.. Planning on making a visit to my programmers colleague. Death collider added on death-spikes object and hindrance. 
+Tweaking some Parallax and changing background. Play the game on occasionally situation, during night time, day time during pause. Trying to figure out what make a game addictive and how polished a first time game app suppose to look like.
