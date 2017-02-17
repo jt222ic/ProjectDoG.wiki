@@ -11,3 +11,6 @@ One night with Northern Light, that follows the subject of my game and I actuall
 
 
 OST = a music play during the series(Original SOund Track)
+
+
+"UPDATE" Plan on doing in-APPstore
