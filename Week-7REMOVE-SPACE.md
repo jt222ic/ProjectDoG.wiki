@@ -14,3 +14,6 @@ OST = a music play during the series(Original SOund Track)
 
 
 "UPDATE" Plan on doing in-APPstore
+
+"Update" 
+Fixed that ads will appear for every 3 deaths, you can abuse the system by exit the game and play again. The death counter will be resetted to = 0;
