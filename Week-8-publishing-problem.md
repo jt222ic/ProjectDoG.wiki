@@ -1,0 +1,2 @@
+- the game does not make any noises
+- auto rotation screen
