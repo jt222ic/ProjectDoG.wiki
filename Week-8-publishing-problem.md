@@ -1,2 +1,4 @@
 - the game does not make any noises
-- auto rotation screen
+- auto rotation screen 
+- Reduce game size
+- game re-work
