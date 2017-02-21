@@ -2,3 +2,5 @@
 - auto rotation screen 
 - Reduce game size
 - game re-work
+- Micro stutter in Camera
+- Building a icon picture
