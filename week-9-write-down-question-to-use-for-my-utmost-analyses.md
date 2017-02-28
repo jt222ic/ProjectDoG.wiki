@@ -12,3 +12,10 @@ First of all I should let the players play the game 3x Times and counting how mu
 * Question 6 (Design) : check the buttons do they seem consistent, have they the right color, the picture balance
 
 * Question 7 Optimal (sound);
+
+
+
+*TuesDay
+
+I think i need to replace the front page of my game which lack the consistent art i made for the game.
+Some research on how to scale and adapt it into Android market place. Android market requirement.
