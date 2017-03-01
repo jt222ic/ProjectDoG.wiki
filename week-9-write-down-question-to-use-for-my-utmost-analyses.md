@@ -14,6 +14,9 @@ First of all I should let the players play the game 3x Times and counting how mu
 * Question 7 Optimal (sound);
 
 
+* Wednesday 
+
+Manage to make an interview with Aslogan, and he actually gave me some important feedback that I havent thought before, which can make my product better in the interactive design.
 
 *TuesDay
 
