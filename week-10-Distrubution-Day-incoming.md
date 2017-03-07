@@ -1,0 +1,1 @@
+I need to read all the agreements on google store on what license i need to take upon and what i need to think beforehand, some including marketing, i know my app cannot compare to bigger AAA Company, but with luck I can hit on my core audience.
