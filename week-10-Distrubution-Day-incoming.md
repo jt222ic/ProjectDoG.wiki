@@ -7,3 +7,5 @@ I need to read all the agreements on google store on what license i need to take
 * Wednesday have spam mailed all the people, trying to get some feedback, require to release an alpha state game, withholding, fullfil all the google developer task, try to plan to make a video trailer
 
 * Most viewed facebook post was a music i produced.. by my analyses people want to watch behind the scene, and video rather than a picture
+
+I add in total of 7$ to marketing my animation clip and total of 15$ for my music in play (i dont want to pay more for facebook, does not seem really trustworthy marketing tricks
