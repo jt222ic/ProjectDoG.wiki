@@ -2,4 +2,6 @@ I need to read all the agreements on google store on what license i need to take
 
 * Monday I manage to make a Facebook business page which contain a summary of my work, It will cost 50$ to have it announce it as ads, which by its own Face book estimation reach 90 viewers per day.
 
-I have a profile picture of the Dog, and Im trying to hold my personal facebook account lowprofile seperate from my business page.
+*Tuesday I have a profile picture of the Dog, and Im trying to hold my personal facebook account lowprofile seperate from my business page.
+
+* Wednesday have spam mailed all the people, trying to get some feedback, require to release an alpha state game, withholding, fullfil all the google developer task, try to plan to make a video trailer
