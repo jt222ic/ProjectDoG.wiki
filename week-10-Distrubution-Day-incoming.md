@@ -9,3 +9,5 @@ I need to read all the agreements on google store on what license i need to take
 * Most viewed facebook post was a music i produced.. by my analyses people want to watch behind the scene, and video rather than a picture
 
 I add in total of 7$ to marketing my animation clip and total of 15$ for my music in play (i dont want to pay more for facebook, does not seem really trustworthy marketing tricks
+
+New Record with working time 👍  from 8:00 to 21:30
