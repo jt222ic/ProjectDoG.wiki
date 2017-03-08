@@ -5,3 +5,5 @@ I need to read all the agreements on google store on what license i need to take
 *Tuesday I have a profile picture of the Dog, and Im trying to hold my personal facebook account lowprofile seperate from my business page.
 
 * Wednesday have spam mailed all the people, trying to get some feedback, require to release an alpha state game, withholding, fullfil all the google developer task, try to plan to make a video trailer
+
+* Most viewed facebook post was a music i produced.. by my analyses people want to watch behind the scene, and video rather than a picture
