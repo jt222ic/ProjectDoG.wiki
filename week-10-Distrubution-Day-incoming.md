@@ -11,3 +11,5 @@ I need to read all the agreements on google store on what license i need to take
 I add in total of 7$ to marketing my animation clip and total of 15$ for my music in play (i dont want to pay more for facebook, does not seem really trustworthy marketing tricks
 
 New Record with working time 👍  from 8:00 to 21:30
+
+Everything is going what i thought, but i need to copy infrigement and it will cost me a leg. depending on the situation.. I think is ok for people to copy my ideas but not owning my product. Copying gamestyle is what people do to make it evolve.
