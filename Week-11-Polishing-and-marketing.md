@@ -1,0 +1,2 @@
+The stress is affecting me both physically and mentally. I rush in a lot of power ups feature trying to make this game more sharper with better sustain with content. Game variation a lot and multiply path could be taken depending how to player act during the game. 
+Maybe add in my secret power up , Time -Rewind , if player by mistake die he can rewind time 2.5 second before to pick alternative path like butterfly effect or die again.
