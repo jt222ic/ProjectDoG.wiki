@@ -10,6 +10,10 @@ Focus on the group will be from children from age 8-12. the function will be eas
 The game will have simple cartoonish artwork such as Angry birds and Cut the rope. My estimation that i have to further progress faster with the project by reducing possible functions, important to make the mechanic works with three important pillars:
 
 
+"UPDATE"
+
+PUBLISHING IN PROGRESS
+
 
 
 
