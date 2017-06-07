@@ -12,7 +12,7 @@ The game will have simple cartoonish artwork such as Angry birds and Cut the rop
 
 "UPDATE"
 
-PUBLISHING IN PROGRESS
+trying to Git all the code
 
 
 
